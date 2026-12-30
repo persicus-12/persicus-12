@@ -1,6 +1,6 @@
-# Hi, I'm Ali Nasirinia 👋
+# Hi, I'm Ali  👋
 
-A software developer passionate about Python, Artificial Intelligence, and building practical software solutions.
+I love to be human.
 
 ---
 
